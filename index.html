@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio - Pamela Lins</title>
+  <style>
+
+    body {
+      font-family: "Poppins", Arial, sans-serif;
+      background-color: #f3f6fa;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(135deg, #78aeec, #ffb6c1);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 40px auto;
+      background: white;
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+
+    section {
+      margin-bottom: 50px;
+    }
+
+    h2 {
+      color:  #78aeec;
+      border-left: 5px solid #78aeec;
+      padding-left: 10px;
+      font-size: 1.8em;
+    }
+
+   
+    .fotos {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 20px;
+      justify-content: center;
+    }
+
+     .fotos {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 20px;
+      justify-content: center;
+    }
+
+    .fotos img {
+      width: 98 px;  
+      height: 120px; 
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+      transition: transform 0.3s;
+    }
+
+    .fotos img:hover {
+      transform: scale(1.05);
+    }
+
+    p {
+      font-size: 1.1em;
+      line-height: 1.6;
+    }
+
+
+    
+    p {
+      font-size: 1.1em;
+      line-height: 1.6;
+    }
+
+    
+    ul {
+      list-style: none;
+      padding: 0;
+      margin-top: 15px;
+    }
+
+    ul li {
+      display: inline-block;
+      background-color: #ffe0ec;
+      color:  #78aeec;
+      margin: 6px;
+      padding: 10px 15px;
+      border-radius: 20px;
+      font-weight: bold;
+    }
+
+  
+  .botao {
+  display: inline-block;
+  background: linear-gradient(135deg,  #78aeec, #ffb6c1);
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px #78aeec(255, 105, 180, 0.4);
+  position: relative;
+  overflow: hidden;
+}
+
+.botao::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -75px;
+  width: 50px;
+  height: 100%;
+  background: #78aeec(255, 255, 255, 0.4);
+  transform: skewX(-25deg);
+  transition: left 0.5s ease;
+}
+
+.botao:hover::before {
+  left: 120%;
+}
+
+.botao:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px #78aeec(255, 105, 180, 0.6);
+}
+
+.botao:active {
+  transform: scale(0.93);
+  background: linear-gradient(135deg, #78aeec, #78aeec);
+}
+
+
+   
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #6aa1e0;
+      color: rgb(0, 0, 0);
+      margin-top: 30px;
+      font-size: 0.95em;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Meu Portfólio</h1>
+    <p>Desenvolvido por Pamela Lins</p>
+  </header>
+
+  <main>
+    <section id="sobre">
+      <h2> Um pouco sobre mim</h2>
+ <div class="fotos">
+        <img src="foto.jpg" alt="Foto 3x4 1">
+        <img src="foto2.jpg" alt="Foto 3x4 2">
+        <img src="foto3.jpg" alt="Foto 3x4 3">
+        <img src="foto4.jpg" alt="Foto 3x4 4">
+        <img src="foto5.jpg" alt="Foto 3x4 5">
+        <img src="foto6.jpg" alt="Foto 3x4 6">
+      </div>
+              
+
+      <p>
+        Olá! Sou Pamela Lins, estudante de Programação Web.  
+        Gosto de aprender novas tecnologias e desenvolver sites simples,
+        bonitos e bem organizados. Estou sempre buscando evoluir
+        e criar projetos criativos com um bom visual.
+      </p>
+
+      <h3>Minhas habilidades</h3>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Figma</li>
+        <li>Canva</li>
+      </ul>
+    </section>
+
+
+    <section id="contato">
+      <h2>Contato</h2>
+      <p><strong>Email:</strong> santanaeduarda760@gmail.com</p>
+      <p><strong>Telefone:</strong> (45) 9818-0422</p>
+     <button class="botao" onclick="alert('Mensagem enviada com sucesso!')">
+  Enviar mensagem
+</button>
+  </main>
+
+  <footer>
+    <p>© 2025 - Desenvolvido por Pamela Lins</p>
+  </footer>
+</body>
+</html>
